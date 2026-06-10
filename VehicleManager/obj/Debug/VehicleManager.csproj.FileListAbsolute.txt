@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\VehicleManager\VehicleManager\bin\Debug\VehicleManager.exe.config
+C:\Users\user\source\repos\VehicleManager\VehicleManager\bin\Debug\VehicleManager.exe
+C:\Users\user\source\repos\VehicleManager\VehicleManager\bin\Debug\VehicleManager.pdb
+C:\Users\user\source\repos\VehicleManager\VehicleManager\obj\Debug\VehicleManager.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\VehicleManager\VehicleManager\obj\Debug\VehicleManager.Form1.resources
+C:\Users\user\source\repos\VehicleManager\VehicleManager\obj\Debug\VehicleManager.Properties.Resources.resources
+C:\Users\user\source\repos\VehicleManager\VehicleManager\obj\Debug\VehicleManager.csproj.GenerateResource.cache
+C:\Users\user\source\repos\VehicleManager\VehicleManager\obj\Debug\VehicleManager.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\VehicleManager\VehicleManager\obj\Debug\VehicleManager.exe
+C:\Users\user\source\repos\VehicleManager\VehicleManager\obj\Debug\VehicleManager.pdb
